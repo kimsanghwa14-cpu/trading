@@ -2,259 +2,259 @@
   "tickers": {
     "SPY": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:12.685Z",
+      "capturedAt": "2026-12-06T03:07:01.694Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "QQQ": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:13.329Z",
+      "capturedAt": "2026-12-06T03:07:02.306Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "IWM": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:13.985Z",
+      "capturedAt": "2026-12-06T03:07:02.921Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "EWY": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:14.632Z",
+      "capturedAt": "2026-12-06T03:07:03.551Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "FXI": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:15.281Z",
+      "capturedAt": "2026-12-06T03:07:04.184Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "SPMO": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:15.932Z",
+      "capturedAt": "2026-12-06T03:07:04.817Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "VUG": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:16.582Z",
+      "capturedAt": "2026-12-06T03:07:05.418Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "VTV": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:17.209Z",
+      "capturedAt": "2026-12-06T03:07:06.009Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "USDU": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:17.851Z",
+      "capturedAt": "2026-12-06T03:07:06.597Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "XLE": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:18.505Z",
+      "capturedAt": "2026-12-06T03:07:07.184Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "GDX": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:19.171Z",
+      "capturedAt": "2026-12-06T03:07:07.777Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "SOXX": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:19.805Z",
+      "capturedAt": "2026-12-06T03:07:08.365Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "XLK": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:20.479Z",
+      "capturedAt": "2026-12-06T03:07:08.967Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "XLI": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:21.464Z",
+      "capturedAt": "2026-12-06T03:07:09.562Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "ITA": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:22.099Z",
+      "capturedAt": "2026-12-06T03:07:10.153Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "XBI": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:22.782Z",
+      "capturedAt": "2026-12-06T03:07:10.738Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "LIT": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:23.439Z",
+      "capturedAt": "2026-12-06T03:07:11.359Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "URA": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:24.095Z",
+      "capturedAt": "2026-12-06T03:07:11.983Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "NVDA": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:24.725Z",
+      "capturedAt": "2026-12-06T03:07:12.578Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "AVGO": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:25.384Z",
+      "capturedAt": "2026-12-06T03:07:13.192Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "AMD": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:26.039Z",
+      "capturedAt": "2026-12-06T03:07:13.814Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "TSM": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:26.682Z",
+      "capturedAt": "2026-12-06T03:07:14.412Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "MU": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:27.330Z",
+      "capturedAt": "2026-12-06T03:07:14.990Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "ASML": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:27.950Z",
+      "capturedAt": "2026-12-06T03:07:15.585Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "AMAT": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:28.607Z",
+      "capturedAt": "2026-12-06T03:07:16.167Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "LRCX": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:29.264Z",
+      "capturedAt": "2026-12-06T03:07:16.762Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "KLAC": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:29.905Z",
+      "capturedAt": "2026-12-06T03:07:17.353Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "VRT": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:30.576Z",
+      "capturedAt": "2026-12-06T03:07:17.946Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "ANET": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:31.257Z",
+      "capturedAt": "2026-12-06T03:07:18.540Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "ETN": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:31.891Z",
+      "capturedAt": "2026-12-06T03:07:19.129Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "GEV": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:32.530Z",
+      "capturedAt": "2026-12-06T03:07:19.726Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "PWR": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:33.153Z",
+      "capturedAt": "2026-12-06T03:07:20.305Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "CEG": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:33.851Z",
+      "capturedAt": "2026-12-06T03:07:20.894Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "CCJ": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:34.510Z",
+      "capturedAt": "2026-12-06T03:07:21.479Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "OKLO": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:35.139Z",
+      "capturedAt": "2026-12-06T03:07:22.074Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "LLY": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:35.789Z",
+      "capturedAt": "2026-12-06T03:07:22.665Z",
       "error": null,
       "width": 466,
       "height": 219
     },
     "NVO": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:36.434Z",
+      "capturedAt": "2026-12-06T03:07:23.241Z",
       "error": null,
       "width": 466,
       "height": 219
@@ -263,9 +263,9 @@
   "sheets": {
     "core": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:37.034Z",
-      "screenshot": "/finviz/market_scan_2026-12-04_core.png",
-      "date": "2026-12-04",
+      "capturedAt": "2026-12-06T03:07:23.839Z",
+      "screenshot": "/finviz/market_scan_2026-12-05_core.png",
+      "date": "2026-12-05",
       "tickers": [
         "SPY",
         "QQQ",
@@ -293,9 +293,9 @@
     },
     "full": {
       "status": "ok",
-      "capturedAt": "2026-12-05T03:30:37.170Z",
-      "screenshot": "/finviz/market_scan_2026-12-04_full.png",
-      "date": "2026-12-04",
+      "capturedAt": "2026-12-06T03:07:23.975Z",
+      "screenshot": "/finviz/market_scan_2026-12-05_full.png",
+      "date": "2026-12-05",
       "tickers": [
         "SPY",
         "QQQ",
@@ -338,7 +338,7 @@
       "error": null
     }
   },
-  "startedAt": "2026-12-05T03:30:12.137Z",
-  "lastUpdatedAt": "2026-12-05T03:30:36.434Z",
-  "completedAt": "2026-12-05T03:30:37.170Z"
+  "startedAt": "2026-12-06T03:07:01.362Z",
+  "lastUpdatedAt": "2026-12-06T03:07:23.241Z",
+  "completedAt": "2026-12-06T03:07:23.975Z"
 }
