@@ -1,50 +1,50 @@
 {
-  "lastRunAt": "2026-12-07T03:10:24.482Z",
+  "lastRunAt": "2026-12-08T07:29:33.728Z",
   "sites": {
     "naver-market-cap": {
-      "capturedAt": "2026-12-07T03:10:34.425Z",
+      "capturedAt": "2026-12-08T07:29:46.506Z",
       "sourceUrl": "https://m.stock.naver.com/domestic/home/capitalization/total",
       "status": "ok",
       "error": null
     },
     "kospi": {
-      "capturedAt": "2026-12-07T03:10:43.724Z",
+      "capturedAt": "2026-12-08T07:29:55.758Z",
       "sourceUrl": "https://m.stock.naver.com/domestic/index/KOSPI/total",
       "status": "ok",
       "error": null
     },
     "kosdaq": {
-      "capturedAt": "2026-12-07T03:10:52.904Z",
+      "capturedAt": "2026-12-08T07:30:04.988Z",
       "sourceUrl": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
       "status": "ok",
       "error": null
     },
     "us-market": {
-      "capturedAt": "2026-12-07T03:11:02.543Z",
+      "capturedAt": "2026-12-08T07:30:14.752Z",
       "sourceUrl": "https://m.stock.naver.com/worldstock/home/USA/marketValue/total",
       "status": "ok",
       "error": null
     },
     "finviz-groups": {
-      "capturedAt": "2026-12-07T03:11:11.879Z",
+      "capturedAt": "2026-12-08T07:30:23.956Z",
       "sourceUrl": "https://www.tradingview.com/markets/stocks-usa/sectorandindustry-sector/",
       "status": "ok",
       "error": null
     },
     "finviz-map": {
-      "capturedAt": "2026-12-07T03:11:21.369Z",
+      "capturedAt": "2026-12-08T07:30:33.218Z",
       "sourceUrl": "https://www.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22SPX500%22%7D",
       "status": "ok",
       "error": null
     },
     "adr": {
-      "capturedAt": "2026-12-07T03:11:31.525Z",
+      "capturedAt": "2026-12-08T07:30:43.728Z",
       "sourceUrl": "https://jusikbot.com/adr",
       "status": "ok",
       "error": null
     },
     "cnn-fear-greed": {
-      "capturedAt": "2026-12-07T03:11:40.199Z",
+      "capturedAt": "2026-12-08T07:30:52.613Z",
       "sourceUrl": "https://feargreedmeter.com/fear-and-greed-index",
       "status": "ok",
       "error": null
@@ -53,9 +53,9 @@
       "capturedAt": "2026-12-05T03:30:11.846Z",
       "sourceUrl": "https://stockcharts.com/freecharts/symbolsummary.html?sym=%24NYA200R",
       "status": "failed",
-      "error": "HTTP 404"
+      "error": "HTTP 403"
     }
   },
-  "completedAt": "2026-12-07T03:11:40.433Z",
+  "completedAt": "2026-12-08T07:30:52.863Z",
   "lastSuccessfulRunAt": "2026-12-05T03:30:11.916Z"
 }
