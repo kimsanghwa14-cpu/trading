@@ -1,50 +1,50 @@
 {
-  "lastRunAt": "2026-12-24T02:19:46.879Z",
+  "lastRunAt": "2026-12-25T02:17:23.396Z",
   "sites": {
     "naver-market-cap": {
-      "capturedAt": "2026-12-24T02:19:56.693Z",
+      "capturedAt": "2026-12-25T02:17:33.181Z",
       "sourceUrl": "https://m.stock.naver.com/domestic/home/capitalization/total",
       "status": "ok",
       "error": null
     },
     "kospi": {
-      "capturedAt": "2026-12-24T02:20:06.031Z",
+      "capturedAt": "2026-12-25T02:17:42.268Z",
       "sourceUrl": "https://m.stock.naver.com/domestic/index/KOSPI/total",
       "status": "ok",
       "error": null
     },
     "kosdaq": {
-      "capturedAt": "2026-12-24T02:20:15.300Z",
+      "capturedAt": "2026-12-25T02:17:51.248Z",
       "sourceUrl": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
       "status": "ok",
       "error": null
     },
     "us-market": {
-      "capturedAt": "2026-12-24T02:20:24.728Z",
+      "capturedAt": "2026-12-25T02:18:00.757Z",
       "sourceUrl": "https://m.stock.naver.com/worldstock/home/USA/marketValue/total",
       "status": "ok",
       "error": null
     },
     "finviz-groups": {
-      "capturedAt": "2026-12-24T02:20:34.017Z",
+      "capturedAt": "2026-12-25T02:18:09.627Z",
       "sourceUrl": "https://www.tradingview.com/markets/stocks-usa/sectorandindustry-sector/",
       "status": "ok",
       "error": null
     },
     "finviz-map": {
-      "capturedAt": "2026-12-24T02:20:43.247Z",
+      "capturedAt": "2026-12-25T02:18:18.916Z",
       "sourceUrl": "https://www.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22SPX500%22%7D",
       "status": "ok",
       "error": null
     },
     "adr": {
-      "capturedAt": "2026-12-24T02:20:53.268Z",
+      "capturedAt": "2026-12-25T02:18:29.096Z",
       "sourceUrl": "https://jusikbot.com/adr",
       "status": "ok",
       "error": null
     },
     "cnn-fear-greed": {
-      "capturedAt": "2026-12-24T02:21:01.953Z",
+      "capturedAt": "2026-12-25T02:18:37.744Z",
       "sourceUrl": "https://feargreedmeter.com/fear-and-greed-index",
       "status": "ok",
       "error": null
@@ -56,6 +56,6 @@
       "error": "HTTP 403"
     }
   },
-  "completedAt": "2026-12-24T02:21:02.196Z",
+  "completedAt": "2026-12-25T02:18:37.909Z",
   "lastSuccessfulRunAt": "2026-12-05T03:30:11.916Z"
 }
